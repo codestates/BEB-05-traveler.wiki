@@ -1,7 +1,8 @@
 <h1> 🏠 Wiki Home </h1>
 <ul> 
-<li> <a href=""> 📝 Introduction </a> </li>
-<li> <a href=""> 🛠 Wire Frame </a> </li>
-<li> <a href=""> ⚙️ DB Schema </a> </li>
-<li> <a href=""> ⌨️ Code </li>
-<li> <a href=""> 📒 API docs <li>
+<li> <a href="https://github.com/codestates/BEB-05-traveler/wiki/Introduction"> 📝 Introduction </a> </li>
+<li> <a href="https://github.com/codestates/BEB-05-traveler/wiki/Wire-frame"> 🛠 Wire Frame </a> </li>
+<li> <a href="https://github.com/codestates/BEB-05-traveler/wiki/DB-Schema"> ⚙️ DB Schema </a> </li>
+<li> <a href="https://github.com/codestates/BEB-05-traveler/wiki/Code"> ⌨️ Code </li>
+<li> <a href="https://github.com/codestates/BEB-05-traveler/wiki/API-Docs"> 📒 API docs <li>
+</ul>
