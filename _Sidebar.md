@@ -3,6 +3,5 @@
 <li> <a href=""> 📝 Introduction </a> </li>
 <li> <a href=""> 🛠 Wire Frame </a> </li>
 <li> <a href=""> ⚙️ DB Schema </a> </li>
-<li> <a href=""> Code </li>
-<li> <a href=""> API docs <li>
-</ul>
+<li> <a href=""> ⌨️ Code </li>
+<li> <a href=""> 📒 API docs <li>
