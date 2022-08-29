@@ -9,6 +9,7 @@
 - 20토큰 NFT의 전송은 상대방의 ID, 닉네임, 지갑 주소 중 하나의 정보를 입력하여 전송합니다. (Select bar에서 선택 가능)
 - create page에서 NFT를 발행 할 수 있습니다.
 - 자신의 NFT 판매 상태를 등록 취소, 판매 등록 하여 관리 할 수 있습니다.
+- NFT market에서 커뮤니티의 토큰을 이용하여 판매중인 NFT를 구매 할 수 있습니다. 
 ## Back-end
 - 사용자의 비밀번호 등 민감한 개인정보는 hash 암호화 처리하여 정보를 보호합니다.
 - Access-token 인증방식을 사용하여 client/browser와의 stateless를 유지합니다.
